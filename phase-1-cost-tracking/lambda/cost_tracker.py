@@ -3,6 +3,8 @@ import json
 import os
 from datetime import datetime, timezone
 
+import utils.transport
+import utils.session
 cloudwatch = boto3.client("cloudwatch", region_name="us-east-1")
 sns = boto3.client("sns", region_name="us-east-1")
 s3 = boto3.client("s3")
